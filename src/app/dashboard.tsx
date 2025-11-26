@@ -9,7 +9,9 @@ export default function Dashboard() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Dashboard</Text>
-      <Button title="Voltar" onPress={() => router.back()} />
+      {/* <Button title="Voltar" onPress={() => router.back()} /> */}
+      <Button title="Voltar" onPress={() => router.push('/')} />
+      <Button title="Nova tela" onPress={() => router.push('/home')} />
     </View>
   );
 }

@@ -2,6 +2,7 @@ import { StyleSheet } from 'react-native';
 
 export const styles = StyleSheet.create({
   button: {
+    display: 'flex',
     backgroundColor: '#67159C',
     borderRadius: 8,
     paddingVertical: 12,
